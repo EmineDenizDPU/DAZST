@@ -1,0 +1,6 @@
+attack,packet_length_W,packet_length_JSD,packet_length_agreement,log_iat_W,log_iat_JSD,log_iat_agreement,ttl_W,ttl_JSD,ttl_agreement,multivariate_MMD
+HTTP_Attack,simulation,simulation,agree,simulation,inconclusive,partial,inconclusive,emulation,partial,simulation
+SYN_Attack,emulation,inconclusive,partial,emulation,emulation,agree,inconclusive,inconclusive,agree,emulation
+TCP_Attack,emulation,emulation,agree,simulation,emulation,conflict,inconclusive,emulation,partial,simulation
+UDP_Attack,emulation,emulation,agree,emulation,emulation,agree,inconclusive,emulation,partial,emulation
+benign,simulation,emulation,conflict,simulation,emulation,conflict,simulation,inconclusive,partial,simulation

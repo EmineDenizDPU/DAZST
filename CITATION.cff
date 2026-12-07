@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated paper."
+title: "Sim-to-Real Gap in DDoS Detection: Multi-Environment Statistical Analysis and Robust DQN Evaluation"
+authors:
+  - family-names: "Deniz Öz"
+    given-names: "Emine"
+    affiliation: "Computer Engineering Department, Faculty of Engineering, Kütahya Dumlupınar University, Kütahya, Türkiye"
+  - family-names: "Serttaş"
+    given-names: "Soydan"
+    affiliation: "Computer Engineering Department, Faculty of Engineering, Kütahya Dumlupınar University, Kütahya, Türkiye"
+preferred-citation:
+  type: article
+  title: "Sim-to-Real Gap in DDoS Detection: Multi-Environment Statistical Analysis and Robust DQN Evaluation"
+  authors:
+    - family-names: "Deniz Öz"
+      given-names: "Emine"
+    - family-names: "Serttaş"
+      given-names: "Soydan"
+  journal: "IEEE Access"
+  year: 2026
+version: "0.1.0"
+date-released: "2026-12-07"
+license: GPL-3.0
